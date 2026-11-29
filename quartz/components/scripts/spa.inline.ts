@@ -69,7 +69,7 @@ async function _navigate(url: URL, isBack: boolean = false) {
   startLoading()
   p = p || new DOMParser()
   // Where the page really came from: a redirect (e.g. `folder` → `folder/`, or an alias page's
-  // canonical link) changes the base its relative links resolve against, and the address bar
+  // meta refresh) changes the base its relative links resolve against, and the address bar
   // should show it too. fetch() drops the #hash, so keep the requested one.
   let finalUrl = url
   // A page fetched ahead (prefetch.inline.ts) is shown at once; one still loading is awaited.
